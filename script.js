@@ -17,10 +17,7 @@ document.getElementById("year").textContent = new Date().getFullYear();
 
 document.getElementById("contact-form").addEventListener("submit", event => {
   event.preventDefault();
-  if (CONTACT_EMAIL === "archcityheroes@gmail.com") {
-    alert("Before this form can prepare an email, add your group's contact email in script.js (CONTACT_EMAIL).");
-    return;
-  }
+  (CONTACT_EMAIL = "archcityheroes@gmail.com")
   const data = new FormData(event.currentTarget);
   const subject = encodeURIComponent(`Arch City Heroes STL — ${data.get("reason")}`);
   const body = encodeURIComponent(
