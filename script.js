@@ -1,6 +1,6 @@
 // IMPORTANT: Replace this with the email address where Arch City Heroes STL
 // wants to receive inquiries before publishing the site.
-const CONTACT_EMAIL = "REPLACE_WITH_YOUR_EMAIL";
+const CONTACT_EMAIL = "archcityheroes@gmail.com";
 
 const menuButton = document.querySelector(".menu-toggle");
 const nav = document.querySelector(".site-nav");
