@@ -13,3 +13,26 @@
 .site-footer{background:#0b1320;color:#fff;padding:40px max(calc((100vw - var(--max))/2),5.5%) 20px}.footer-brand{margin-bottom:13px}.site-footer>p{font-size:11px;color:#9eabba}.footer-bottom{border-top:1px solid #ffffff20;margin-top:27px;padding-top:15px;display:flex;justify-content:space-between;gap:15px;color:#8996a7;font-size:9px}.footer-bottom a{color:#f15a60;font-weight:700}
 @media(max-width:800px){.site-header{padding:0 5%;height:70px}.menu-toggle{display:flex;flex-direction:column;gap:5px;padding:8px}.menu-toggle span{width:23px;height:2px;background:#fff}.site-nav{display:none;position:absolute;top:70px;left:0;right:0;background:#0d1523;padding:20px 5%;flex-direction:column;align-items:stretch;gap:17px}.site-nav.open{display:flex}.nav-cta{text-align:center}.hero{grid-template-columns:1fr;padding:60px 6% 45px;gap:35px}.hero-art{height:330px;margin:0}.hero-content{max-width:620px}.section{padding:75px 6%}.section-grid,.join-section,.contact-inner{grid-template-columns:1fr;gap:35px}.section-heading{align-items:start;flex-direction:column;gap:15px}.activity-grid{grid-template-columns:repeat(2,1fr)}.join-section{padding:70px 6%}.join-art{height:300px;max-width:500px;width:100%;margin:auto}.contact-section{padding:70px 6%}.event-callout{flex-wrap:wrap}.event-callout .button{margin-left:95px}.footer-bottom{flex-wrap:wrap}}
 @media(max-width:520px){.brand-mark{width:40px;height:38px;font-size:15px}.brand-name{font-size:14px}.hero{padding-top:48px}.hero-art{height:280px}.hero-stamp{right:12px;top:20px}.section{padding-top:62px;padding-bottom:62px}.activity-grid{grid-template-columns:1fr}.activity-card{min-height:0}.event-callout{padding:22px;gap:15px}.event-callout>div:nth-child(2){flex:1;min-width:180px}.event-callout .button{margin-left:0;width:100%}.contact-panel{padding:24px 20px}.contact-panel form{grid-template-columns:1fr}.contact-panel label,.contact-panel input,.contact-panel select,.contact-panel textarea{grid-column:1!important}.form-hint{grid-column:1}.footer-bottom{flex-direction:column}.join-art{height:260px}}
+/* Homepage group photograph */
+.hero-photo {
+  clip-path: none;
+  overflow: hidden;
+  background: #101827;
+}
+
+.hero-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.hero-photo .comic-caption {
+  background: rgba(16, 24, 39, 0.8);
+  padding: 10px 14px;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
