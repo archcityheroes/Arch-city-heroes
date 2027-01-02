@@ -36,3 +36,42 @@
   width: 100%;
   box-sizing: border-box;
 }
+
+/* GOOGLE EVENT CALENDAR */
+.event-calendar {
+  margin: 30px 0;
+  padding: 24px;
+  background: var(--navy);
+  border-bottom: 4px solid var(--red);
+}
+
+.event-calendar h3 {
+  color: #fff;
+  font: 700 28px 'Barlow Condensed';
+  text-transform: uppercase;
+  margin: 0 0 18px;
+}
+
+.event-calendar iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  background: var(--paper);
+}
+
+/* MOBILE CALENDAR */
+@media (max-width: 700px) {
+  .event-calendar {
+    padding: 12px;
+    margin: 20px 0;
+  }
+
+  .event-calendar h3 {
+    font-size: 24px;
+    margin-bottom: 14px;
+  }
+
+  .event-calendar iframe {
+    height: 600px;
+  }
+}
